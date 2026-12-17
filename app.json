@@ -1,0 +1,15 @@
+{
+    "id": "da816ec4-1455-5415-9f4c-597ee704686a",
+    "name": "BCR Assembly Stage Management",
+    "publisher": "Business Central with Raj",
+    "version": "2.0.0.0",
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "runtime": "15.0",
+    "idRanges": [
+        {
+            "from": 60000,
+            "to": 80999
+        }
+    ]
+}
