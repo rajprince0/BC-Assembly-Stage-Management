@@ -1,6 +1,9 @@
 # Assembly Stage Management
 
-![Business Central](https://img.shields.io/badge/Business_Central-26.0-0078D4) ![AL runtime](https://img.shields.io/badge/AL_runtime-15.0-00897B)
+![Business Central](https://img.shields.io/badge/Dynamics_365-Business_Central-0078D4)
+![AL](https://img.shields.io/badge/Language-AL-00897B)
+![Version](https://img.shields.io/badge/BC-26.0+-blue)
+![Runtime](https://img.shields.io/badge/Runtime-15.0-green)
 
 Track which components are still missing from an assembly order and follow the purchase, transfer or bulk assembly documents supplying them.
 
